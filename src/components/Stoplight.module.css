@@ -1,0 +1,44 @@
+.housing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  width: 8.5rem;
+  padding: 1.5rem 1.35rem;
+  background: #161616;
+  border: 3px solid #2a2a2a;
+  border-radius: 2.75rem;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.06),
+    0 16px 32px rgb(0 0 0 / 0.4);
+}
+
+.lamp {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  background: var(--lamp);
+  box-shadow: inset 0 -10px 14px rgb(0 0 0 / 0.45);
+}
+
+.red {
+  --lamp: #4a1212;
+  --glow: #ff2d2d;
+}
+
+.yellow {
+  --lamp: #4a3d0c;
+  --glow: #ffd400;
+}
+
+.green {
+  --lamp: #0f3d16;
+  --glow: #3dff55;
+}
+
+.active {
+  background: var(--glow);
+  box-shadow:
+    0 0 22px 8px color-mix(in srgb, var(--glow) 65%, transparent),
+    inset 0 -8px 12px rgb(0 0 0 / 0.18);
+}
