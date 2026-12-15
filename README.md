@@ -1,4 +1,4 @@
-# Silkline
+# Stoplight
 
 A React and TypeScript stoplight. One lamp is lit at a time, and the page shows only that light, centered.
 
